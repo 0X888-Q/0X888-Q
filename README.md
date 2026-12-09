@@ -41,18 +41,6 @@
 ###
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0X888-Q/0X888-Q/output-arcade/galaga-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0X888-Q/0X888-Q/output-arcade/galaga-contribution-graph.svg" />
-  <img alt="galaga" src="https://raw.githubusercontent.com/0X888-Q/0X888-Q/output-arcade/galaga-contribution-graph.svg" />
-</picture>
-
-</div>
-
-###
-
-<div align="center">
 <sub>Пишу инструменты, которыми пользуюсь каждый день. Открытым здесь нечего быть, кроме этой страницы.</sub>
 </div>
 
