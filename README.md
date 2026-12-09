@@ -9,9 +9,25 @@
 ###
 
 <div align="center">
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,lua,php,cpp,powershell,bash,html,css" alt="languages" />
+</div>
 
-<img src="https://skillicons.dev/icons?i=python,typescript,powershell,docker,postgres,git,linux" alt="stack" />
+###
 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,npm,pnpm,vite,react,threejs,express,tailwind,sqlite,mysql" alt="web" />
+</div>
+
+###
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux,windows,ubuntu,debian,redis,cloudflare,git,github" alt="infrastructure" />
+</div>
+
+###
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,githubactions,blender,opencv,pytorch,cmake" alt="tools" />
 </div>
 
 ###
