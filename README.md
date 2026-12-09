@@ -34,16 +34,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=0X888-Q&theme=bear&show_icons=true&hide_border=true&locale=ru" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=0X888-Q&theme=bear&show_icons=true&hide_border=true&hide_rank=true&locale=ru" />
 <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=0X888-Q&layout=compact&theme=bear&hide_border=true&locale=ru" />
-
-</div>
-
-###
-
-<div align="center">
-
-<img src="https://github-trophies.vercel.app/?username=0X888-Q&theme=radical&no-frame=true&no-bg=true&margin-w=4" />
 
 </div>
 
