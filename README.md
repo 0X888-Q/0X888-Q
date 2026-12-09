@@ -34,8 +34,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=0X888-Q&theme=bear&show_icons=true&hide_border=true&locale=ru&count_private=true" />
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=0X888-Q&layout=compact&theme=bear&hide_border=true&locale=ru&count_private=true&langs_count=8" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=0X888-Q&theme=bear&show_icons=true&hide_border=true&locale=ru" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=0X888-Q&layout=compact&theme=bear&hide_border=true&locale=ru" />
 
 </div>
 
